@@ -1,0 +1,1 @@
+I'm a passionate code enthusiast dedicated to growing my skills in Python, SQL, and beyond. This GitHub is my space for exploring new projects, building useful tools, and sharing what I learn along the way. I’m always eager to learn more about data processing, automation, web development, and anything else that sparks my curiosity!
